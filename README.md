@@ -2,7 +2,6 @@
 
 🎓 **Informatics Graduate** from Universitas Ahmad Dahlan (UAD), specializing in **Digital Forensics**, **Network Security**, and **Software Engineering**. I love bridging hardware prototyping and software automation to solve real-world operational and cybersecurity problems.
 
-
 ---
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Iqbalarbani/Iqbalarbani/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
@@ -20,6 +19,7 @@
 ---
 
 ### 💻 Tech Stack & Tools
+
 
 
 **Languages**
