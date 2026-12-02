@@ -10,7 +10,6 @@
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Iqbalarbani/Iqbalarbani/pacman-output/pacman-contribution-graph.svg?game=pacman">
 </picture>
 
-
 ### 🚀 About Me
 - 🔭 **Currently working on:** Network automation & wireless security research, logistics/technical operations systems, and full-stack web tools.
 - 🛡️ **Background:** Former Forensic Laboratory Practicum Assistant at UAD.
